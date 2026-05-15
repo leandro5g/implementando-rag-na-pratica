@@ -1,0 +1,59 @@
+Pergunta: O que significa treinar uma rede neural?
+
+Resposta: Treinar uma rede neural é o processo de ensinar a essa rede a reconhecer padrões nos dados, de forma que ela possa fazer previsões ou classificações precisas. Pense em uma rede neural como um monte de "minicalculadoras" matemáticas conectadas, tentando encontrar padrões escondidos nos dados.
+
+No contexto do material, imagine que você tem uma lista de pessoas com informações como idade, cor favorita e localização. Ao "treinar" a rede neural, você alimenta essa lista de pessoas e informa a qual categoria cada pessoa pertence. Depois, você apresenta uma nova pessoa com informações semelhantes e a rede neural tenta determinar a qual categoria essa nova pessoa tem maior probabilidade de pertencer.
+
+Cada informação (idade, cor, localização) se torna um parâmetro de entrada para a rede. Esses parâmetros são enviados para a primeira camada do modelo, chamada de "camada oculta". Essa camada é composta por vários "neurônios", que são como as "minicalculadoras" que mencionei. Cada neurônio recebe os valores de entrada, faz seus próprios cálculos internos misturando esses dados e gera um novo número de saída.
+
+As saídas de uma camada se tornam as entradas para a próxima camada, e assim por diante. A quantidade de neurônios em cada camada pode variar e é ajustada ao longo do tempo para melhorar a precisão dos resultados.
+
+
+Contexto:
+
+text: ] 
+ 
+Toda vez que você for trabalhar com processamento de máquina ou machine learning, 
+acontece essa etapa de normalização e conversão dos dados para tensores, é dessa forma 
+que a máquina consegue aprender padrões, prever situações e recomendar produtos 
+ 
+Na próxima aula, vamos avançar ainda mais a partir deste ponto, você vai entender o que são 
+redes neurais, porque se diz “treinar uma rede neural” e vou continuar esse exemplo treinando 
+a rede para classificar a categoria de uma pessoa 
+ idade Idade normalizada 
+Erick 30 (30-25)/(40-25) = 0.33 
+Ana 25 (25-25)/(40-25) = 0 
+Carlos 40 (40-25)/(40-25) = 1
+---
+
+text: Efeito fade 
+Agora que você já entendeu como transformar seus dados em tensores e normalizar tudo para 
+trabalhar entre 0 e 1, chega a parte mais mágica (e divertida!) do machine learning: as redes 
+neurais. 
+https://www.notablecap.com/blog/the-anatomy-of-a-neural-network 
+Como funciona uma rede neural no TensorFlow.js? 
+Uma rede neural é como se fosse um monte de operações matemáticas conectadas, 
+tentando encontrar padrões escondidos nos dados. 
+Pegando o exemplo da aula anterior, você vai enviar essa lista de pessoas para uma rede 
+neural,  vai alimentar ela com qual categoria esses clientes estão inclusos e então vai criar uma 
+nova pessoa e o algoritmo vai tentar determinar em qual categoria essa pessoa tem mais 
+probabilidade de ser 
+Vamos ver de uma forma mais prática. Voltando à aula anterior, tinhamos essa lista:  
+const pessoas = [ 
+  { nome: "Erick", idade: 30, cor: "azul", localizacao: "São Paulo" }, 
+  { nome: "Ana", idade: 25, cor: "vermelho", localizacao: "Rio" },
+---
+
+text: Uma rede neural geralmente é representada com imagens como essa. 
+Cada input vira um parâmetro — por exemplo, idade, cor e localização da pessoa — e é 
+enviado para a primeira camada do modelo. 
+Essa primeira etapa, chamada de camada oculta, é composta por vários “neurônios”, que são 
+como minicalculadoras matemáticas. 
+Cada neurônio recebe todos os valores de entrada, faz suas próprias continhas internas 
+(misturando idade, cor, localização, etc.) e gera um novo número de saída. 
+Ali por exemplo, cada bolinha de camada oculta, representa um neurônio, neste exemplo, eu 
+usei apenas 4 neurônios, mais por visualização, mas na aula de criar um sistema de 
+recomendação, vamos usar mais de 120 neurônios diferentes, essas quantidades de 
+neurônios, você vai refinando com o tempo, comparando se os resultados que sairam estão de 
+acordo com o que você estava esperando 
+Essas saídas então viram a entrada para a próxima camada, cada camada vira como se fosse
